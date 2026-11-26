@@ -50,10 +50,6 @@ The response is JSON: `{ title, count, markdown }`.
 - Items outside the time window and duplicate headlines (the same story from several outlets) are removed.
 - Long digests are split into Discord-sized messages (≤ 1,900 characters).
 
-## Development
-
-[`generate_workflow.py`](generate_workflow.py) builds the JSON; `python test_workflow.py` runs 6 tests (structure, no secrets, time-window clamping, filtering and de-duplication on a sample feed, Discord splitting) with the Code nodes executed in Node.js.
-
 ## Costs and limits
 
 - One Gemini 2.5 Flash call per briefing (a fraction of a cent).
