@@ -57,7 +57,7 @@ The response is JSON: `{ title, count, markdown }`.
 
 ## Status
 
-Verified on 2026-10-27 on a self-hosted n8n with real feeds and real Gemini calls: on-demand mode (13 stories from the last 3 days) and daily mode (30 stories from 4 feeds, split into 8 Discord messages; the Discord send was disabled for the test); 6 local tests passing.
+Verified on 2026-10-27 on a self-hosted n8n with real feeds and real Gemini calls: on-demand mode (13 stories from the last 3 days) and daily mode (30 stories from 4 feeds, split into 8 Discord messages; the Discord send was disabled for the test).
 
 ## License
 
